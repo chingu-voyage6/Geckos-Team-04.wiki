@@ -1,6 +1,6 @@
 ## Overall Goal and Expectations
 
-Our team goal is to reverse-engineer the Thumbtack site and help each other learn.
+Our team goal is to reverse-engineer the [Thumbtack](https://www.thumbtack.com) website and help each other learn.
 
 ## Specific Goal
 
@@ -19,3 +19,5 @@ Daily (M-F) Slack "stand-ups" answering these three questions:
 ## Our Stack
 
 ## Coding Standards
+
+## MVP
